@@ -306,11 +306,11 @@ def test_without_an_expected_remote_nothing_is_pulled(repos):
     "left, right",
     [
         (
-            "https://github.com/ellmos-ai/system-auditor",
-            "git@github.com:ellmos-ai/system-auditor.git",
+            "https://github.com/open201miles/system-auditor",
+            "git@github.com:open201miles/system-auditor.git",
         ),
-        ("https://github.com/Ellmos-AI/System-Auditor.git", "ssh://git@github.com/ellmos-ai/system-auditor"),
-        ("https://github.com/ellmos-ai/system-auditor/", "https://GitHub.com/ellmos-ai/system-auditor"),
+        ("https://github.com/open201miles/system-auditor.git", "ssh://git@github.com/open201miles/system-auditor"),
+        ("https://github.com/open201miles/system-auditor/", "https://GitHub.com/open201miles/system-auditor"),
     ],
 )
 def test_remote_comparison_ignores_scheme_suffix_and_case(left, right):
@@ -320,10 +320,10 @@ def test_remote_comparison_ignores_scheme_suffix_and_case(left, right):
 @pytest.mark.parametrize(
     "left, right",
     [
-        ("https://github.com/ellmos-ai/system-auditor", "https://github.com/someone/system-auditor"),
-        ("https://github.com/ellmos-ai/system-auditor", "https://github.com/ellmos-ai/system-auditor-x"),
-        ("https://github.com/ellmos-ai/system-auditor", "https://gitlab.com/ellmos-ai/system-auditor"),
-        ("https://github.com/ellmos-ai/system-auditor", ""),
+        ("https://github.com/open201miles/system-auditor", "https://github.com/someone/system-auditor"),
+        ("https://github.com/open201miles/system-auditor", "https://github.com/ellmos-ai/system-auditor-x"),
+        ("https://github.com/open201miles/system-auditor", "https://gitlab.com/open201miles/system-auditor"),
+        ("https://github.com/open201miles/system-auditor", ""),
     ],
 )
 def test_remote_comparison_keeps_other_repositories_apart(left, right):

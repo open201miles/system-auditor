@@ -78,7 +78,7 @@ def test_readme_badges_parity():
 
     expected_badges = [
         "https://img.shields.io/badge/pytest-209",
-        "https://github.com/ellmos-ai/system-auditor/actions/workflows/ci.yml/badge.svg",
+        "https://github.com/open201miles/system-auditor/actions/workflows/ci.yml/badge.svg",
         "https://img.shields.io/badge/python-3.10",
         "https://img.shields.io/badge/ecosystem-ellmos--ai-purple",
         "https://img.shields.io/badge/umbrella-open--bricks-blueviolet",
@@ -177,7 +177,7 @@ def test_security_policy_and_invariants():
     assert "security@open-bricks.org" in security
     assert "lukas@open-bricks.org" in security
     assert "support@lukasgeiger.com" in security
-    assert "github.com/ellmos-ai/system-auditor/security/advisories" in security
+    assert "github.com/open201miles/system-auditor/security/advisories" in security
     assert "Zero-Egress" in security
     assert "Local-First" in security
 

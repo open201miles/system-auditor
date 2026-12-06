@@ -3,7 +3,7 @@
 
 # system-auditor
 
-[![CI](https://github.com/ellmos-ai/system-auditor/actions/workflows/ci.yml/badge.svg)](https://github.com/ellmos-ai/system-auditor/actions/workflows/ci.yml)
+[![CI](https://github.com/open201miles/system-auditor/actions/workflows/ci.yml/badge.svg)](https://github.com/open201miles/system-auditor/actions/workflows/ci.yml)
 [![tests](https://img.shields.io/badge/pytest-209%20bestanden%20%7C%20100%25-brightgreen)](tests/)
 [![python](https://img.shields.io/badge/python-3.10%20%7C%203.11%20%7C%203.12%20%7C%203.13-blue)](pyproject.toml)
 [![platforms](https://img.shields.io/badge/platforms-Windows%20%7C%20Linux%20%7C%20macOS-lightgrey)](pyproject.toml)
@@ -405,12 +405,12 @@ sequenceDiagram
 
 | Repository | Schwerpunkt | Integrationsrolle mit `system-auditor` |
 |---|---|---|
-| [`ellmos-ai/system-explorer`](https://github.com/ellmos-ai/system-explorer) | System-Kartierung | Liefert strukturierte Bestandskarten („was ist da") |
-| [`ellmos-ai/system-auditor`](https://github.com/ellmos-ai/system-auditor) | Audit & Urteil | Bewertet Regeltreue, Integration und Governance-Konsistenz |
-| [`ellmos-ai/ellmos-controlcenter-mcp`](https://github.com/ellmos-ai/ellmos-controlcenter-mcp) | MCP-Steuerungsebene | Kontext-Paketierung, Werkzeug-Routing und Fähigkeits-Erkennung |
+| [`open201miles/system-explorer`](https://github.com/open201miles/system-explorer) | System-Kartierung | Liefert strukturierte Bestandskarten („was ist da") |
+| [`open201miles/system-auditor`](https://github.com/open201miles/system-auditor) | Audit & Urteil | Bewertet Regeltreue, Integration und Governance-Konsistenz |
+| [`open201miles/controlcenter-mcp`](https://github.com/open201miles/controlcenter-mcp) | MCP-Steuerungsebene | Kontext-Paketierung, Werkzeug-Routing und Fähigkeits-Erkennung |
 | [`ellmos-ai/ellmos-delegation-authority`](https://github.com/ellmos-ai/ellmos-delegation-authority) | Kryptografische Autorität | Nonce-basierte kryptografische Delegationsverträge |
-| [`ellmos-ai/sqlite-transit-sync`](https://github.com/ellmos-ai/sqlite-transit-sync) | Datenbank-Transit | Zero-Egress WAL-checkpointed SQLite-Replikation |
-| [`ellmos-ai/ellmos-voice-io`](https://github.com/ellmos-ai/ellmos-voice-io) | Sprachschnittstelle | Zero-Egress lokale Sprachsynthese und Audio-Telemetrie |
+| [`open201miles/sqlite-transit-sync`](https://github.com/open201miles/sqlite-transit-sync) | Datenbank-Transit | Zero-Egress WAL-checkpointed SQLite-Replikation |
+| [`open201miles/201miles-voice-io`](https://github.com/open201miles/201miles-voice-io) | Sprachschnittstelle | Zero-Egress lokale Sprachsynthese und Audio-Telemetrie |
 | [`ellmos-ai/memoryhooker-provenance`](https://github.com/ellmos-ai/memoryhooker-provenance) | Provenienz-Verfolgung | Kryptografische Beleg-Hashes und Audit-Trail-Validierung |
 | [`ellmos-ai/workflowhooker-provenance`](https://github.com/ellmos-ai/workflowhooker-provenance) | Workflow-Attestierung | Unveränderliche Ausführungsprotokolle und Multi-Host-Verifikation |
 | [`dev-bricks/automation-master`](https://github.com/dev-bricks/automation-master) | Aufgaben-Automation | Orchestriert automatisierte Stapel- und Wartungsabläufe |

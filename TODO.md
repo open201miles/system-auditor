@@ -48,7 +48,7 @@ Die zwei großen offenen Fragen des Fable-Reviews sind beantwortet:
 - [x] `prompts/AUDITOR.en.md` + `templates/*.en.md` — Sprachstufe Core (P-006).
 - [x] Freigabe zur Veröffentlichung vom User erteilt (2026-08-16).
 - [x] Final Gate Check 10/10 PASS → `RELEASE_GATE.md` (UNLOCKED).
-- [x] Remote: `ellmos-ai/system-auditor`.
+- [x] Remote: `open201miles/system-auditor`.
 
 ## Offen — Ausbau
 

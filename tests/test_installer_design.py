@@ -338,7 +338,7 @@ def test_invalid_producer_pin_is_rejected_before_any_git_call(tmp_path, monkeypa
 
     monkeypatch.setattr(audit, "_git", forbidden)
     with pytest.raises(audit.DesignAuditError, match="immutable"):
-        audit._producer(tmp_path, "https://github.com/ellmos-ai/system-auditor", "short")
+        audit._producer(tmp_path, "https://github.com/open201miles/system-auditor", "short")
 
 
 def test_bundle_policy_changed_after_native_verification_is_rejected(tmp_path, monkeypatch):

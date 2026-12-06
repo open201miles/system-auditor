@@ -381,7 +381,7 @@ def audit_design(
     identities = {
         "system-auditor": (
             auditor_root,
-            "https://github.com/ellmos-ai/system-auditor",
+            "https://github.com/open201miles/system-auditor",
             producer_commit,
         ),
         "ellmos-installer": (
@@ -391,7 +391,7 @@ def audit_design(
         ),
         "open-ocean": (
             ocean_cli.parent.parent,
-            "https://github.com/ellmos-ai/open-ocean",
+            "https://github.com/open201miles/201miles-adaptive-installer",
             ocean_commit,
         ),
     }
