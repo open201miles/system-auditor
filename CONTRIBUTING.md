@@ -1,6 +1,6 @@
 # Contributing to system-auditor
 
-Thank you for your interest in contributing to **system-auditor** (`ellmos-ai/system-auditor`), the evidence-based multi-host system audit engine with deterministic meta-audit bundling, discrete calendar windows, and write-guard concurrency protection.
+Thank you for your interest in contributing to **system-auditor** (`open201miles/system-auditor`), the evidence-based multi-host system audit engine with deterministic meta-audit bundling, discrete calendar windows, and write-guard concurrency protection.
 
 [English](#english) | [Deutsch](#deutsch)
 
@@ -28,7 +28,7 @@ Every contribution must preserve our 10 foundational system and operational inva
 
 1. **Clone the repository** (Plan D canonical clone):
    ```bash
-   git clone https://github.com/ellmos-ai/system-auditor.git
+   git clone https://github.com/open201miles/system-auditor.git
    cd system-auditor
    ```
 
@@ -106,7 +106,7 @@ Jeder Beitrag muss unsere 10 grundlegenden System- und Betriebsinvarianten wahre
 
 1. **Repository klonen** (Plan D kanonischer Klon):
    ```bash
-   git clone https://github.com/ellmos-ai/system-auditor.git
+   git clone https://github.com/open201miles/system-auditor.git
    cd system-auditor
    ```
 

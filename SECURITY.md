@@ -50,7 +50,7 @@ If you discover a potential security vulnerability, privilege escalation path, o
 
 - **Maintainer Contact**: `security@ellmos.ai`
 - **Umbrella Security**: `security@open-bricks.org` / `lukas@open-bricks.org` / `support@lukasgeiger.com`
-- **GitHub Security Advisory**: [Report a Vulnerability](https://github.com/ellmos-ai/system-auditor/security/advisories)
+- **GitHub Security Advisory**: [Report a Vulnerability](https://github.com/open201miles/system-auditor/security/advisories)
 
 Please include:
 1. Steps to reproduce or a minimal proof-of-concept.
@@ -107,6 +107,6 @@ Wenn Sie eine Sicherheitslücke oder ein Datenschutzproblem in `system-auditor` 
 
 - **Maintainer-Kontakt**: `security@ellmos.ai`
 - **Dachverband-Kontakt**: `security@open-bricks.org` / `lukas@open-bricks.org` / `support@lukasgeiger.com`
-- **GitHub Security Advisory**: [Sicherheitslücke melden](https://github.com/ellmos-ai/system-auditor/security/advisories)
+- **GitHub Security Advisory**: [Sicherheitslücke melden](https://github.com/open201miles/system-auditor/security/advisories)
 
 Erstmeldungen werden innerhalb von **24 bis 48 Stunden** bestätigt, eine qualifizierte Triage-Einschätzung erfolgt innerhalb von **5 Werktagen**, und Patches werden über GitHub Security Advisories koordiniert bereitgestellt.

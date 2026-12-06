@@ -4,7 +4,7 @@
 ## 2026-10-02 — Pfad B: Discoverability, Visuelle Architektur, ASCII-Vier-Sichten-Topologie, Bilinguale CONTRIBUTING.md Guidelines & Level 1 SBOM Re-Audit
 
 ### 1. Ausgangslage & Kriterien
-- Repository: ellmos-ai/system-auditor (C:\_Local_DEV\repos\system-auditor)
+- Repository: open201miles/system-auditor (C:\_Local_DEV\repos\system-auditor)
 - Version: 0.9.2 (strikte Einhaltung von T-20260920-167562623: unverändert beibehalten)
 - Kategorie: Evidence-Based Multi-Host Audit Engine & Meta Bundling
 - Initialer Status: Clean working tree auf Branch `master`, 0 aktive Locks via lock_status.py (UNLOCKED), >48h Ruhezustand (>24h Cooldown, letzte Pfad-B-Prüfung vor 6 Tagen am 2026-09-26).
@@ -19,7 +19,7 @@
 4. Level 1 SBOM Plain-Text Companion & Re-Audit Stand 2026-10-02:
    - `THIRD_PARTY_LICENSES.txt` und `THIRD_PARTY_LICENSES.md` als vollständiger Level 1 SBOM Begleiter Stand 2026-10-02 re-auditiert (10-Invarianten-Matrix `INV-LOCAL-01` bis `INV-SLA-10` [alle 10 VERIFIED], unprivileged `RunAsInvoker` Non-Elevation-Garantie, Zero-Copyleft & 100% Permissive Open Source Stack [MIT, PSF-2.0], gesetzlicher Hinweis § 521 BGB Gefälligkeitsrecht und verbindliche 48h Security Response SLA); `NOTICE` verifiziert.
 5. PEP 621 Standardisierung in pyproject.toml:
-   - Registrierung der kanonischen Projekt-URLs für `"Contributing"`, `"Level 1 SBOM"`, `"Level 1 SBOM (Text)"`, `"Plain-Text License"`, `"Marketing Log"` unter `[project.urls]`; kanonische Verankerung der `Homepage` auf `https://github.com/ellmos-ai/system-auditor#readme`; 20 Keywords alphabetisch sortiert.
+   - Registrierung der kanonischen Projekt-URLs für `"Contributing"`, `"Level 1 SBOM"`, `"Level 1 SBOM (Text)"`, `"Plain-Text License"`, `"Marketing Log"` unter `[project.urls]`; kanonische Verankerung der `Homepage` auf `https://github.com/open201miles/system-auditor#readme`; 20 Keywords alphabetisch sortiert.
 6. Shields.io Badges & Dokumentations-Parität (README.md, README_de.md, llms.txt):
    - Erweiterung um `Level 1 SBOM: Plain-Text Audited`, `Contributing: Guide`, `last checked: 2026-10-02` und `verified: 2026-10-02` (DE: `Level 1 SBOM: Reiner Text Geprüft`, `Mitwirken: Leitfaden`, `Geprüft: 2026-10-02`).
    - RAG-Manifest `llms.txt` Stand 2026-10-02 aktualisiert (209 Tests Baseline, Level 1 SBOM Plain-Text Companion Verlinkung, CONTRIBUTING.md, 4-View ASCII-Topologie Notizen).
@@ -29,7 +29,7 @@
 ## 2026-09-30 — Pfad A: Repository-Hygiene, CI Lifecycle Workflows, Lock Defense, Level 1 SBOM Text Companion & Vertragstest-Ausbau
 
 ### 1. Ausgangslage & Kriterien
-- Repository: ellmos-ai/system-auditor (C:\_Local_DEV\repos\system-auditor)
+- Repository: open201miles/system-auditor (C:\_Local_DEV\repos\system-auditor)
 - Version: 0.9.2 (strikte Einhaltung von T-20260920-167562623: unverändert beibehalten)
 - Kategorie: Evidence-Based Multi-Host Audit Engine & Meta Bundling
 - Initialer Status: Clean working tree auf Branch `master`, 0 aktive Locks via lock_status.py (UNLOCKED), >96h Ruhezustand (>24h Cooldown, letzte Pfad-A-Prüfung vor 7 Tagen am 2026-09-23).
@@ -57,7 +57,7 @@
 ## 2026-09-26 — Pfad B: Discoverability, Visuelle Architektur, 18-Punkte Bilaterale Navigation, Level 1 SBOM Invariantenmatrix, Zielgruppen & Alternativenvergleich
 
 ### 1. Ausgangslage & Kriterien
-- Repository: ellmos-ai/system-auditor (C:\_Local_DEV\repos\system-auditor)
+- Repository: open201miles/system-auditor (C:\_Local_DEV\repos\system-auditor)
 - Version: 0.9.2 (strikte Einhaltung von T-20260920-167562623: unverändert beibehalten)
 - Kategorie: Evidence-Based Multi-Host Audit Engine & Meta Bundling
 - Initialer Status: Clean working tree auf Branch `master`, 0 aktive Locks via lock_status.py, >62h Ruhezustand (>24h Cooldown, letzte Pfad-B-Prüfung vor 10 Tagen am 2026-09-16).
@@ -66,7 +66,7 @@
 1. Version-Freeze Disziplin:
    - Versionsnummer `0.9.2` in `pyproject.toml`, Quellcode, Manifesten und Dokumentation strikt unverändert beibehalten gem. `T-20260920-167562623`.
 2. Remote Discoverability:
-   - Homepage URL via `gh repo edit` auf kanonische URL `https://github.com/ellmos-ai/system-auditor#readme` harmonisiert.
+   - Homepage URL via `gh repo edit` auf kanonische URL `https://github.com/open201miles/system-auditor#readme` harmonisiert.
    - Topics auf 20/20 Capacity bestätigt (`audit`, `cli`, `governance`, `multi-agent`, `python`, `ellmos-ai`, `evidence`, `multi-machine`, `system-audit`, `developer-tools`, `local-first`, `meta-audit`, `verification`, `zero-egress`, `compliance`, `cross-platform`, `drift-detection`, `offline-first`, `open-bricks`, `quality-assurance`).
 3. PEP 621 Standardisierung in pyproject.toml & .gitignore:
    - Pytest `addopts = "-ra -v --basetemp=.pytest_temp"`, `norecursedirs` mit `.pytest_temp` und `.hypothesis` gehärtet; `.gitignore` um `.pytest_temp/` und `.pytest_tmp*/` erweitert.
@@ -89,7 +89,7 @@
 ## 2026-09-23 — Pfad A: Repository-Hygiene, Canonical NOTICE, CI-Welcome & Topic-Sättigung
 
 ### 1. Ausgangslage & Kriterien
-- Repository: ellmos-ai/system-auditor (C:\_Local_DEV\repos\system-auditor)
+- Repository: open201miles/system-auditor (C:\_Local_DEV\repos\system-auditor)
 - Version: 0.9.2 (eingefroren gemäß T-20260920-167562623)
 - Kategorie: Evidence-Based Multi-Host Audit Engine & Meta Bundling
 - Initialer Status: Clean working tree auf Branch `master`, 0 aktive Locks, 63h Ruhezustand (>24h Cooldown).
@@ -115,7 +115,7 @@
 ## 2026-09-16 — Pfad B: Discoverability, GitHub-Metadaten, 3-Stufen Konvergenz-Diagramm & Paritäts-Härtung
 
 ### 1. Ausgangslage & Kriterien
-- Repository: ellmos-ai/system-auditor (C:\_Local_DEV\repos\system-auditor)
+- Repository: open201miles/system-auditor (C:\_Local_DEV\repos\system-auditor)
 - Version: 0.9.2
 - Kategorie: Evidence-Based Multi-Host Audit Engine & Meta Bundling
 - Initialer Status: Clean working tree auf Branch `master`, 0 aktive Locks, 73h Ruhezustand (>24h Cooldown).
@@ -140,7 +140,7 @@
 ## 2026-09-13 — Pfad A: Repository-Hygiene, CI-Timeout- & Stale-Härtung, Multi-Host Gitignore & Vertragstests
 
 ### 1. Ausgangslage & Kriterien
-- Repository: ellmos-ai/system-auditor (C:\_Local_DEV\repos\system-auditor)
+- Repository: open201miles/system-auditor (C:\_Local_DEV\repos\system-auditor)
 - Version: 0.9.2 (vorher 0.9.1)
 - Kategorie: Evidence-Based Multi-Host Audit Engine & Meta Bundling
 - Initialer Status: Clean working tree auf Branch `master`, 0 aktive Locks, 24.3h Ruhezustand (>24h Cooldown).
@@ -162,7 +162,7 @@
 ## 2026-09-09 — Pfad B: Discoverability, Branding, Dual Mermaid & Governance Invariants Hardening
 
 ### 1. Ausgangslage & Kriterien
-- Repository: ellmos-ai/system-auditor (C:\_Local_DEV\repos\system-auditor)
+- Repository: open201miles/system-auditor (C:\_Local_DEV\repos\system-auditor)
 - Version: 0.9.1
 - Kategorie: Evidence-Based Multi-Host Audit Engine & Meta Bundling
 - Initialer Status: Clean working tree auf Branch `master`, 0 aktive Locks, 56h Ruhezustand (>24h Cooldown).

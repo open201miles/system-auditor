@@ -3,7 +3,7 @@
 
 # system-auditor
 
-[![CI](https://github.com/ellmos-ai/system-auditor/actions/workflows/ci.yml/badge.svg)](https://github.com/ellmos-ai/system-auditor/actions/workflows/ci.yml)
+[![CI](https://github.com/open201miles/system-auditor/actions/workflows/ci.yml/badge.svg)](https://github.com/open201miles/system-auditor/actions/workflows/ci.yml)
 [![tests](https://img.shields.io/badge/pytest-209%20passed%20%7C%20100%25-brightgreen)](tests/)
 [![python](https://img.shields.io/badge/python-3.10%20%7C%203.11%20%7C%203.12%20%7C%203.13-blue)](pyproject.toml)
 [![platforms](https://img.shields.io/badge/platforms-Windows%20%7C%20Linux%20%7C%20macOS-lightgrey)](pyproject.toml)
@@ -405,12 +405,12 @@ sequenceDiagram
 
 | Repository | Focus | Integration Role with `system-auditor` |
 |---|---|---|
-| [`ellmos-ai/system-explorer`](https://github.com/ellmos-ai/system-explorer) | System Mapping | Provides structured inventory maps ("what is there") |
-| [`ellmos-ai/system-auditor`](https://github.com/ellmos-ai/system-auditor) | Audit & Verdict | Evaluates compliance, integration, and governance consistency |
-| [`ellmos-ai/ellmos-controlcenter-mcp`](https://github.com/ellmos-ai/ellmos-controlcenter-mcp) | MCP Control Plane | Context packing, tool routing, and capability discovery |
+| [`open201miles/system-explorer`](https://github.com/open201miles/system-explorer) | System Mapping | Provides structured inventory maps ("what is there") |
+| [`open201miles/system-auditor`](https://github.com/open201miles/system-auditor) | Audit & Verdict | Evaluates compliance, integration, and governance consistency |
+| [`open201miles/controlcenter-mcp`](https://github.com/open201miles/controlcenter-mcp) | MCP Control Plane | Context packing, tool routing, and capability discovery |
 | [`ellmos-ai/ellmos-delegation-authority`](https://github.com/ellmos-ai/ellmos-delegation-authority) | Cryptographic Authority | Nonce-based cryptographic delegation grants |
-| [`ellmos-ai/sqlite-transit-sync`](https://github.com/ellmos-ai/sqlite-transit-sync) | Database Transit | Zero-egress WAL-checkpointed SQLite replication |
-| [`ellmos-ai/ellmos-voice-io`](https://github.com/ellmos-ai/ellmos-voice-io) | Voice Interface | Zero-egress local speech synthesis and audio telemetry |
+| [`open201miles/sqlite-transit-sync`](https://github.com/open201miles/sqlite-transit-sync) | Database Transit | Zero-egress WAL-checkpointed SQLite replication |
+| [`open201miles/201miles-voice-io`](https://github.com/open201miles/201miles-voice-io) | Voice Interface | Zero-egress local speech synthesis and audio telemetry |
 | [`ellmos-ai/memoryhooker-provenance`](https://github.com/ellmos-ai/memoryhooker-provenance) | Provenance Tracking | Cryptographic evidence hashes and audit trail validation |
 | [`ellmos-ai/workflowhooker-provenance`](https://github.com/ellmos-ai/workflowhooker-provenance) | Workflow Attestation | Immutable execution logs and cross-system workflow verification |
 | [`dev-bricks/automation-master`](https://github.com/dev-bricks/automation-master) | Task Automation | Orchestrates automated batch maintenance workflows |
