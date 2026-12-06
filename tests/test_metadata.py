@@ -189,10 +189,10 @@ def test_sibling_ecosystem_and_urls():
 
     sibling_repos = [
         "system-explorer",
-        "ellmos-controlcenter-mcp",
+        "controlcenter-mcp",
         "ellmos-delegation-authority",
         "sqlite-transit-sync",
-        "ellmos-voice-io",
+        "201miles-voice-io",
         "memoryhooker-provenance",
         "workflowhooker-provenance",
         "automation-master",
