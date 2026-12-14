@@ -7,6 +7,10 @@ Versionierung nach [SemVer](https://semver.org/lang/de/).
 
 Pfad B Discoverability, Visuelle Architektur, ASCII-Vier-Sichten-Topologie, Bilinguale CONTRIBUTING.md Guidelines, Level 1 SBOM Stand 2026-10-02 Re-Audit & PEP 621 URL-Erweiterung (2026-10-02).
 
+### Sicherheit
+
+- **Ausweichweg für Sicherheitsmeldungen (T-20261214-820728330, 2026-12-14):** Private Vulnerability Reporting ist für dieses Repository nicht aktiviert, und die genannten Sicherheits- und Maintainer-Postfächer stellen nicht mehr zu. `SECURITY.md` (EN/DE) nennt deshalb das Advisory-Formular und als Ausweichweg ein detailfreies Issue „Security contact request“; es gibt kein überwachtes Sicherheitspostfach. `CONTRIBUTING.md`, `README.md`, `README_de.md` und `THIRD_PARTY_LICENSES.txt` nennen die toten Adressen nicht mehr. Reaktionszeiten sind Best-Effort-Ziele, keine vertragliche Zusage. `tests/test_metadata.py` prüft Ausweichweg und Abwesenheit der toten Adressen (keine neuen Testfälle). Ältere Einträge bleiben historisch.
+
 ### Hinzugefuegt
 
 - **Einstellung `multi_domain_mode` für Mehrdomänen-Läufe (T-20261114-668731702, Nutzerauftrag 2026-11-14):** Werden mehrere Domänen zugeteilt, entschied bisher allein das ausführende Modell, ob es nacheinander oder mit parallelen Forks arbeitet. Am 14.11. liefen so vier Forks gleichzeitig (je 350–400 Tsd. Tokens, 36–48 min) und belasteten den Host. Neu sind die Schlüssel `multi_domain_mode` (`sequential` als Standard, `parallel`) und `max_parallel` (nur für `parallel`, Standard 2). Ungültige Werte fallen mit Hinweis auf `sequential` zurück. `system-auditor config` zeigt beides. Die Rollen-Prompts (de/en, Leitprinzip 1) legen fest, dass der Wert aus `config` gilt. Bei `parallel` schreiben Teilläufe Maßnahmen nur als Entwurf, und ein Agent stellt sie nach Dedup zentral zu. Drei neue Tests.
