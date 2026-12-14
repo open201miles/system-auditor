@@ -173,10 +173,10 @@ def test_security_policy_and_invariants():
     assert "## English" in security
     assert "## Deutsch" in security
     assert "`0.9.x`" in security
-    assert "security@ellmos.ai" in security
-    assert "security@open-bricks.org" in security
-    assert "lukas@open-bricks.org" in security
-    assert "support@lukasgeiger.com" in security
+    for dead in ("@ellmos.ai", "@open-bricks.org", "@lukasgeiger.com"):
+        assert dead not in security, f"Undeliverable {dead} contact in SECURITY.md"
+    # PVR is disabled for this repository: one detail-free issue fallback per language.
+    assert security.count("issues/new?title=Security%20contact%20request") == 2
     assert "github.com/open201miles/system-auditor/security/advisories" in security
     assert "Zero-Egress" in security
     assert "Local-First" in security
@@ -366,10 +366,15 @@ def test_governance_invariants_10_points_matrix():
         assert key in readme_de, f"Invariant '{key}' missing in README_de.md"
 
 
-def test_security_policy_triage_and_open_bricks_contact():
-    """Verify triage SLA commitments and open-bricks security contacts in SECURITY.md."""
+def test_security_policy_triage_and_contact_fallback():
+    """Verify best-effort triage targets and that no retired mailbox is named as a contact."""
     security = (ROOT / "SECURITY.md").read_text(encoding="utf-8")
-    assert "security@open-bricks.org" in security
+    assert "best-effort maintainer targets" in security
+    assert "Best-Effort-Ziele" in security
+    for rel in ("CONTRIBUTING.md", "README.md", "README_de.md", "THIRD_PARTY_LICENSES.txt"):
+        text = (ROOT / rel).read_text(encoding="utf-8")
+        for dead in ("@ellmos.ai", "@open-bricks.org", "@lukasgeiger.com"):
+            assert dead not in text, f"Undeliverable {dead} contact in {rel}"
     assert "5 business days" in security
     assert "5 Werktagen" in security
     assert "48 hours" in security

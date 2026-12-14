@@ -155,7 +155,7 @@ A single machine can only ever see one half of that reality. Comparing the valid
 | **7. One Current Answer Per Window** | Single authoritative multi-host answer per window, avoiding stale duplicate reports | Window-level rewriting of meta reports; historical versions preserve themselves via window tokens |
 | **8. Coverage Transparency Floor** | Honest absence-of-proof prevents uninspected paths from masquerading as divergence | `unverifiable` classification tier tracks verified presence, absence, and unvisited sinks |
 | **9. Multi-Host & Lock Hardening** | Immune to cloud-sync conflict files and multi-agent lock contamination | Hardened `.gitignore` ignoring `*-conflict-*`, `*.sync-temp-*`, and `LOCK.*` tokens |
-| **10. 48h Security & 5-Day Triage SLA** | Committed vulnerability disclosure response and transparent patch lifecycle | Documented SLA in `SECURITY.md`, coordinated triage within 5 business days via `security@open-bricks.org` |
+| **10. 48h Security & 5-Day Triage SLA** | Best-effort vulnerability disclosure response and transparent patch lifecycle | Response targets in `SECURITY.md`, coordinated triage target of 5 business days via private reporting or the detail-free fallback |
 
 ---
 

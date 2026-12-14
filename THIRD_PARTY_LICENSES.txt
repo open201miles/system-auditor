@@ -64,6 +64,6 @@ All 10 architectural and runtime governance invariants are confirmed:
 - INV-SINGLE-07: One Current Answer Per Window (historical versions preserve themselves via window tokens)
 - INV-COVER-08: Coverage Transparency Floor (uninspected paths categorized as unverifiable)
 - INV-LOCK-09: Multi-Host & Lock Hardening (immune to cloud-sync conflict files and lock contamination)
-- INV-SLA-10: 48h Response, 5-Day Triage SLA (coordinated disclosure via security@open-bricks.org)
+- INV-SLA-10: 48h Response, 5-Day Triage targets, best effort (coordinated disclosure via private reporting or the detail-free fallback in SECURITY.md)
 
 Refer to `THIRD_PARTY_LICENSES.md` for full cross-reference matrix and component analyses.

@@ -76,7 +76,7 @@ Before submitting any Pull Request or pushing changes, verify that all quality g
 
 ### 5. Reporting Security Vulnerabilities
 
-Please do not open public GitHub issues for security vulnerabilities. Instead, refer to our [Security Policy](SECURITY.md) and report via `security@open-bricks.org` or `security@ellmos.ai` in accordance with our binding 48-hour response SLA.
+Please do not open public GitHub issues for security vulnerabilities. Instead, refer to our [Security Policy](SECURITY.md) and report via [GitHub Private Vulnerability Reporting](https://github.com/open201miles/system-auditor/security/advisories/new) or, while that form is not enabled, the detail-free fallback described there (48-hour response target, best effort). There is no monitored security mailbox.
 
 ### 6. Statutory Disclaimer (§ 521 BGB)
 
@@ -154,7 +154,7 @@ Vor jedem Commit oder Pull Request müssen alle Qualitäts-Gates erfolgreich dur
 
 ### 5. Meldung von Sicherheitslücken
 
-Sicherheitsrelevante Schwachstellen bitte nicht über öffentliche GitHub-Issues melden. Bitte die [Sicherheitsrichtlinie](SECURITY.md) beachten und Meldungen an `security@open-bricks.org` oder `security@ellmos.ai` senden (verbindliche 48h Reaktions-SLA).
+Sicherheitsrelevante Schwachstellen bitte nicht über öffentliche GitHub-Issues melden. Bitte die [Sicherheitsrichtlinie](SECURITY.md) beachten und über [GitHub Private Vulnerability Reporting](https://github.com/open201miles/system-auditor/security/advisories/new) melden oder, solange dieses Formular nicht aktiviert ist, den dort beschriebenen detailfreien Ausweichweg nutzen (48h-Reaktionsziel, Best Effort). Es gibt kein überwachtes Sicherheitspostfach.
 
 ### 6. Gesetzlicher Haftungsausschluss (§ 521 BGB)
 

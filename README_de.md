@@ -155,7 +155,7 @@ Eine einzelne Maschine sieht immer nur eine Hälfte der Realität. Der Vergleich
 | **7. Eine gültige Antwort je Fenster** | Einzelne maßgebliche Multi-Host-Antwort je Fenster verhindert widersprüchliche Berichte | Überschreiben auf Fenster-Ebene; historische Stände bewahren sich durch eigene Zeit-Token |
 | **8. Ehrliche Nicht-Belegbarkeit** | Ehrliche Abwesenheit von Belegen verhindert falsche Drift-Meldungen bei Prüfungslücken | `unverifiable`-Stufe unterscheidet geprüfte Anwesenheit, geprüfte Abwesenheit und unbesuchte Senken |
 | **9. Multi-Host- & Lock-Härtung** | Immun gegen Cloud-Sync-Konfliktdateien und Multi-Agenten-Lock-Artefakte | Gehärtete `.gitignore` mit Ignorierung von `*-conflict-*`, `*.sync-temp-*` und `LOCK.*`-Token |
-| **10. 48h Sicherheits- & 5-Tage-Triage-SLA** | Verbindliche Schwachstellen-Reaktionszeiten und transparenter Patch-Lebenszyklus | Dokumentierte SLA in `SECURITY.md`, koordinierte Triage innerhalb von 5 Werktagen via `security@open-bricks.org` |
+| **10. 48h Sicherheits- & 5-Tage-Triage-SLA** | Best-Effort-Reaktionsziele für Schwachstellen und transparenter Patch-Lebenszyklus | Reaktionsziele in `SECURITY.md`, koordiniertes Triage-Ziel von 5 Werktagen via vertraulicher Meldung oder detailfreiem Ausweichweg |
 
 ---
 
