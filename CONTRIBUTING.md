@@ -22,7 +22,7 @@ Every contribution must preserve our 10 foundational system and operational inva
 - **One Current Answer Per Window (`INV-SINGLE-07`)**: Single authoritative multi-host answer per window, avoiding stale duplicate reports while preserving history.
 - **Coverage Transparency Floor (`INV-COVER-08`)**: Honest absence-of-proof floor prevents uninspected paths from masquerading as divergence (`unverifiable` tier).
 - **Multi-Host & Lock Hardening (`INV-LOCK-09`)**: Immune to cloud-sync conflict files and multi-agent lock contamination (`LOCK.*`, `*-conflict-*`).
-- **Audit Trails & Security SLA (`INV-SLA-10`)**: Immutable audit reports, Level 1 SBOM transparency, and a binding 48h Security Response SLA.
+- **Audit Trails & Security SLA (`INV-SLA-10`)**: Immutable audit reports, Level 1 SBOM transparency, and a targeted 48h Security Response SLA.
 
 ### 2. Local Development & Setup
 
@@ -100,7 +100,7 @@ Jeder Beitrag muss unsere 10 grundlegenden System- und Betriebsinvarianten wahre
 - **Eine gültige Antwort je Fenster (`INV-SINGLE-07`)**: Einzelne autoritative Multi-Host-Antwort je Fenster verhindert veraltete Duplikate bei Erhalt der Historie.
 - **Transparente Abdeckungsgrenze (`INV-COVER-08`)**: Ehrliche Abwesenheit von Belegen verhindert Fehlalarme (`unverifiable`-Klasse).
 - **Multi-Host- & Lock-Härtung (`INV-LOCK-09`)**: Immun gegen Cloud-Sync-Konfliktdateien und Lock-Kontamination (`LOCK.*`, `*-conflict-*`).
-- **Revisionssicherheit & 48h SLA (`INV-SLA-10`)**: Unveränderliche Auditberichte, Level 1 SBOM Transparenz und verbindliche 48h Sicherheits-Reaktions-SLA.
+- **Revisionssicherheit & 48h SLA (`INV-SLA-10`)**: Unveränderliche Auditberichte, Level 1 SBOM Transparenz und angestrebte 48h Sicherheits-Reaktions-SLA.
 
 ### 2. Lokale Entwicklung & Setup
 

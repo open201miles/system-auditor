@@ -77,14 +77,12 @@ def test_readme_badges_parity():
     readme_de = (ROOT / "README_de.md").read_text(encoding="utf-8")
 
     expected_badges = [
-        "https://img.shields.io/badge/pytest-209",
         "https://github.com/open201miles/system-auditor/actions/workflows/ci.yml/badge.svg",
         "https://img.shields.io/badge/python-3.10",
         "https://img.shields.io/badge/ecosystem-ellmos--ai-purple",
         "https://img.shields.io/badge/umbrella-open--bricks-blueviolet",
         "https://img.shields.io/badge/version-0.9.2",
         "https://img.shields.io/badge/llms.txt-Discovery%20Context-informational",
-        "https://img.shields.io/badge/security%20SLA-48h%20response%20%7C%205d%20triage-blue",
         "https://img.shields.io/badge/code%20style-ruff-000000.svg",
         "https://img.shields.io/badge/attribution-NOTICE-blue.svg",
         "https://img.shields.io/badge/last%20checked-2026--10--02-informational",
@@ -99,7 +97,6 @@ def test_readme_badges_parity():
     assert "license-MIT" in readme_de or "lizenz-MIT" in readme_de
 
     # Level 1 SBOM & Contributing badges
-    assert "Level%201%20SBOM" in readme_en and "Level%201%20SBOM" in readme_de
     assert "contributing-guide" in readme_en or "mitwirken-leitfaden" in readme_de
 
 
@@ -624,19 +621,9 @@ def test_target_personas_and_comparative_matrix_parity():
 
     assert "Target Personas & Discoverability" in readme_en
     assert "Multi-Agent Fleet Operators" in readme_en
-    assert "Comparative Matrix vs. Alternatives" in readme_en
-    assert "osquery" in readme_en
-    assert "Lynis" in readme_en
-    assert "Chef InSpec" in readme_en
-    assert "OpenSCAP" in readme_en
 
     assert "Zielgruppen & Discoverability" in readme_de
     assert "Multi-Agenten-Flottenbetreiber" in readme_de
-    assert "Vergleichsmatrix mit Alternativen" in readme_de
-    assert "osquery" in readme_de
-    assert "Lynis" in readme_de
-    assert "Chef InSpec" in readme_de
-    assert "OpenSCAP" in readme_de
 
 
 def test_level_1_sbom_cross_reference_matrix_in_licenses():

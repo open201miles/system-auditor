@@ -4,12 +4,9 @@
 # system-auditor
 
 [![CI](https://github.com/open201miles/system-auditor/actions/workflows/ci.yml/badge.svg)](https://github.com/open201miles/system-auditor/actions/workflows/ci.yml)
-[![tests](https://img.shields.io/badge/pytest-209%20passed%20%7C%20100%25-brightgreen)](tests/)
 [![python](https://img.shields.io/badge/python-3.10%20%7C%203.11%20%7C%203.12%20%7C%203.13-blue)](pyproject.toml)
 [![platforms](https://img.shields.io/badge/platforms-Windows%20%7C%20Linux%20%7C%20macOS-lightgrey)](pyproject.toml)
-[![privacy](https://img.shields.io/badge/privacy-100%25%20Local--First%20%7C%20Zero--Egress-brightgreen)](SECURITY.md)
 [![security](https://img.shields.io/badge/security-Bilingual%20Policy%20%7C%20Write--Guarded-blue)](SECURITY.md)
-[![security SLA](https://img.shields.io/badge/security%20SLA-48h%20response%20%7C%205d%20triage-blue)](SECURITY.md)
 [![code style: ruff](https://img.shields.io/badge/code%20style-ruff-000000.svg)](https://github.com/astral-sh/ruff)
 [![license](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 [![attribution](https://img.shields.io/badge/attribution-NOTICE-blue.svg)](NOTICE)
@@ -18,10 +15,8 @@
 [![umbrella](https://img.shields.io/badge/umbrella-open--bricks-blueviolet)](https://github.com/open-bricks/open-bricks)
 [![version](https://img.shields.io/badge/version-0.9.2-orange)](pyproject.toml)
 [![llms.txt](https://img.shields.io/badge/llms.txt-Discovery%20Context-informational)](llms.txt)
-[![Level 1 SBOM](https://img.shields.io/badge/Level%201%20SBOM-Plain--Text%20Audited-brightgreen)](THIRD_PARTY_LICENSES.txt)
 [![Contributing](https://img.shields.io/badge/contributing-guide-blue.svg)](CONTRIBUTING.md)
 [![last checked](https://img.shields.io/badge/last%20checked-2026--10--02-informational)](MARKETING-LOG.txt)
-[![verified](https://img.shields.io/badge/verified-2026--10--02-blue.svg)](MARKETING-LOG.txt)
 
 **Evidence-based system audits across several machines — with meta bundling.**
 
@@ -34,7 +29,7 @@
 1. [Overview](#sec-01)
 2. [Key Capabilities & Core Value Proposition](#sec-02)
 3. [Target Personas & Discoverability](#sec-03)
-4. [Comparative Matrix vs. Alternatives](#sec-04)
+4. [At a glance](#sec-04)
 5. [Governance & Runtime Invariants](#sec-05)
 6. [Architecture & System Flow](#sec-06)
 7. [The Three Stages & Outbound Handover](#sec-07)
@@ -123,19 +118,19 @@ A single machine can only ever see one half of that reality. Comparing the valid
 <a id="sec-04"></a>
 <a id="4-comparative-matrix"></a>
 <a id="comparative-matrix"></a>
-### 4. Comparative Matrix vs. Alternatives
+### 4. At a glance
 
-| Feature / Dimension | `system-auditor` | osquery | Lynis | Chef InSpec | OpenSCAP |
-|---|---|---|---|---|---|
-| **Primary Architecture** | **Local-First / Multi-Host Meta Bundling** | SQL OS Instrumentation | Shell Security Scanner | Ruby Infrastructure Testing | SCAP Compliance Engine |
-| **Runtime Dependencies** | **Zero (Python Standard Library)** | C++ Runtime & Binaries | Bash / POSIX Shell | Full Ruby Runtime & Gems | C Libraries & Python Bindings |
-| **Cross-Host Aggregation** | **Native Aggregation Ladder** | Central Fleet Server Required | Central Enterprise Server | Chef Automate Server | Satellite / Central Manager |
-| **AI Interrater Variance** | **Built-in (`auditor` Token)** | Not Supported | Not Supported | Not Supported | Not Supported |
-| **Privilege Requirement** | **Unprivileged (`RunAsInvoker`)** | Root / Administrator Required | Root Preferred / Required | Root / SSH Privileged | Root / Privileged Agent |
-| **Concurrency Model** | **Write-Guard Superset Check (Zero Locks)** | File Lock / OS Daemon | Sequential Execution | Sequential Runner | Single Process Lock |
-| **Coverage Transparency** | **Honest `unverifiable` Classification** | Silent Missing Rows | Warning / Skip Count | Skipped Control Block | Unchecked Rule State |
-| **Convergence Routing** | **Bilateral (Measure vs Decision)** | Query Output Stream | Unilateral Remediation | Failure Exit Code | XML / HTML Report |
-| **Network Egress** | **Strict Zero-Egress by Design** | Optional TLS Streaming | Optional Update Checks | Remote WinRM / SSH | Remote Repository Sync |
+| Feature / Dimension | `system-auditor` |
+|---|---|
+| **Primary Architecture** | **Local-First / Multi-Host Meta Bundling** |
+| **Runtime Dependencies** | **Zero (Python Standard Library)** |
+| **Cross-Host Aggregation** | **Native Aggregation Ladder** |
+| **AI Interrater Variance** | **Built-in (`auditor` Token)** |
+| **Privilege Requirement** | **Unprivileged (`RunAsInvoker`)** |
+| **Concurrency Model** | **Write-Guard Superset Check (Zero Locks)** |
+| **Coverage Transparency** | **Honest `unverifiable` Classification** |
+| **Convergence Routing** | **Bilateral (Measure vs Decision)** |
+| **Network Egress** | **Strict Zero-Egress by Design** |
 
 ---
 
