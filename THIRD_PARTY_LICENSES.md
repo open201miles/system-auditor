@@ -38,7 +38,7 @@ All network access, telemetry, remote logging, and privileged operations are str
 | `INV-SINGLE-07` | One Current Answer Per Window | Single authoritative multi-host answer per window; historical versions preserve themselves via window tokens. | `system_auditor.meta` & `tests/test_meta.py` | VERIFIED |
 | `INV-COVER-08` | Coverage Transparency Floor | Honest absence-of-proof prevents uninspected paths from masquerading as divergence (`unverifiable` tier). | `system_auditor.compare` & `tests/test_compare.py` | VERIFIED |
 | `INV-LOCK-09` | Multi-Host & Lock Hardening | Immune to cloud-sync conflict files and multi-agent lock contamination (`LOCK.*`, `*-conflict-*`). | `tests/test_metadata.py` (`test_gitignore_hygiene_patterns`) | VERIFIED |
-| `INV-SLA-10` | 48h Security & 5-Day Triage SLA | Committed vulnerability disclosure response and transparent patch lifecycle; zero-copyleft permissive MIT license. | `SECURITY.md`, `README.md`, `[NOTICE](NOTICE)` | VERIFIED |
+| `INV-SLA-10` | 48h Security & 5-Day Triage SLA | Targeted vulnerability disclosure response and transparent patch lifecycle; zero-copyleft permissive MIT license. | `SECURITY.md`, `README.md`, `[NOTICE](NOTICE)` | VERIFIED |
 
 ---
 

@@ -4,12 +4,9 @@
 # system-auditor
 
 [![CI](https://github.com/open201miles/system-auditor/actions/workflows/ci.yml/badge.svg)](https://github.com/open201miles/system-auditor/actions/workflows/ci.yml)
-[![tests](https://img.shields.io/badge/pytest-209%20bestanden%20%7C%20100%25-brightgreen)](tests/)
 [![python](https://img.shields.io/badge/python-3.10%20%7C%203.11%20%7C%203.12%20%7C%203.13-blue)](pyproject.toml)
 [![platforms](https://img.shields.io/badge/platforms-Windows%20%7C%20Linux%20%7C%20macOS-lightgrey)](pyproject.toml)
-[![privacy](https://img.shields.io/badge/datenschutz-100%25%20Local--First%20%7C%20Zero--Egress-brightgreen)](SECURITY.md)
 [![security](https://img.shields.io/badge/sicherheit-Bilinguale%20Policy%20%7C%20Write--Guarded-blue)](SECURITY.md)
-[![security SLA](https://img.shields.io/badge/security%20SLA-48h%20response%20%7C%205d%20triage-blue)](SECURITY.md)
 [![code style: ruff](https://img.shields.io/badge/code%20style-ruff-000000.svg)](https://github.com/astral-sh/ruff)
 [![license](https://img.shields.io/badge/lizenz-MIT-green)](LICENSE)
 [![attribution](https://img.shields.io/badge/attribution-NOTICE-blue.svg)](NOTICE)
@@ -18,10 +15,8 @@
 [![umbrella](https://img.shields.io/badge/umbrella-open--bricks-blueviolet)](https://github.com/open-bricks/open-bricks)
 [![version](https://img.shields.io/badge/version-0.9.2-orange)](pyproject.toml)
 [![llms.txt](https://img.shields.io/badge/llms.txt-Discovery%20Context-informational)](llms.txt)
-[![Level 1 SBOM](https://img.shields.io/badge/Level%201%20SBOM-Reiner%20Text%20Gepr%C3%BCft-brightgreen)](THIRD_PARTY_LICENSES.txt)
 [![Contributing](https://img.shields.io/badge/mitwirken-leitfaden-blue.svg)](CONTRIBUTING.md)
 [![last checked](https://img.shields.io/badge/last%20checked-2026--10--02-informational)](MARKETING-LOG.txt)
-[![geprüft](https://img.shields.io/badge/gepr%C3%BCft-2026--10--02-blue.svg)](MARKETING-LOG.txt)
 
 **Belegbasierte Systemaudits über mehrere Maschinen — mit Meta-Bündelung.**
 
@@ -34,7 +29,7 @@
 1. [Überblick](#sec-01)
 2. [Kernfähigkeiten & Nutzenversprechen](#sec-02)
 3. [Zielgruppen & Discoverability](#sec-03)
-4. [Vergleichsmatrix mit Alternativen](#sec-04)
+4. [Eigenschaften im Überblick](#sec-04)
 5. [Governance & Laufzeit-Invarianten](#sec-05)
 6. [Architektur & Systemfluss](#sec-06)
 7. [Die drei Stufen & Handover-Vertrag](#sec-07)
@@ -123,19 +118,19 @@ Eine einzelne Maschine sieht immer nur eine Hälfte der Realität. Der Vergleich
 <a id="sec-04"></a>
 <a id="4-vergleichsmatrix"></a>
 <a id="vergleichsmatrix"></a>
-### 4. Vergleichsmatrix mit Alternativen
+### 4. Eigenschaften im Überblick
 
-| Funktion / Dimension | `system-auditor` | osquery | Lynis | Chef InSpec | OpenSCAP |
-|---|---|---|---|---|---|
-| **Primäre Architektur** | **Local-First / Multi-Host Meta-Bündelung** | SQL-Betriebssystem-Audit | Shell-Sicherheitsscanner | Ruby Infrastruktur-Tests | SCAP Konformitäts-Engine |
-| **Laufzeit-Abhängigkeiten** | **Null (Python-Standardbibliothek)** | C++ Laufzeit & Binaries | Bash / POSIX Shell | Komplette Ruby-Runtime & Gems | C-Bibliotheken & Python-Bindings |
-| **Multi-Host Aggregation** | **Native Aggregationsleiter** | Zentraler Fleet-Server erforderlich | Zentraler Enterprise-Server | Chef Automate Server | Red Hat Satellite / Spacewalk |
-| **KI-Interrater-Varianz** | **Integriert (`auditor`-Token)** | Nicht unterstützt | Nicht unterstützt | Nicht unterstützt | Nicht unterstützt |
-| **Privilegien-Anforderung** | **Unprivilegiert (`RunAsInvoker`)** | Root / Administrator erforderlich | Root bevorzugt / erforderlich | Root / SSH mit Privilegien | Root / Privilegierter Agent |
-| **Nebenläufigkeits-Modell** | **Schreibsicherung (Zero Locks)** | Dateisperren / OS-Daemon | Sequentielle Ausführung | Sequentieller Runner | Einzelprozess-Sperre |
-| **Transparente Nicht-Belegbarkeit** | **Ehrliche `unverifiable`-Klasse** | Fehlende Zeilen ohne Nachweis | Warnung / Überspringen | Übersprungener Kontrollblock | Ungeprüfter Regelzustand |
-| **Konvergenz-Steuerung** | **Bilateral (Maßnahme vs Entscheidung)** | SQL-Ergebnisstrom | Unilaterale Skripte | Exit-Code bei Fehler | XML / HTML Bericht |
-| **Netzwerk-Egress** | **Strikter Zero-Egress by Design** | Optionale TLS-Übertragung | Optionale Update-Prüfung | Remote WinRM / SSH | Remote Repository Sync |
+| Funktion / Dimension | `system-auditor` |
+|---|---|
+| **Primäre Architektur** | **Local-First / Multi-Host Meta-Bündelung** |
+| **Laufzeit-Abhängigkeiten** | **Null (Python-Standardbibliothek)** |
+| **Multi-Host Aggregation** | **Native Aggregationsleiter** |
+| **KI-Interrater-Varianz** | **Integriert (`auditor`-Token)** |
+| **Privilegien-Anforderung** | **Unprivilegiert (`RunAsInvoker`)** |
+| **Nebenläufigkeits-Modell** | **Schreibsicherung (Zero Locks)** |
+| **Transparente Nicht-Belegbarkeit** | **Ehrliche `unverifiable`-Klasse** |
+| **Konvergenz-Steuerung** | **Bilateral (Maßnahme vs Entscheidung)** |
+| **Netzwerk-Egress** | **Strikter Zero-Egress by Design** |
 
 ---
 
